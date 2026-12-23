@@ -1,30 +1,74 @@
-> **Архивная версия проекта.** Этот репозиторий содержит первую версию каталога фильмов. Актуальная версия доступна в [movie-catalog](https://github.com/vyacheres/movie-catalog).
+<div align="center">
 
-# Каталог фильмов
+# Movies Catalog · First Version
 
-Каталог с поиском по названию и фильтрами по жанру и году. Можно открыть карточку, добавить фильм в избранное и оставить отзыв. 
+**The archived first version of the React movie catalog.**
 
-## Технологии
+`React` · `Vite` · `React Router` · `Zustand`
 
-- React
-- Vite
-- React Router
-- Zustand
-- TanStack Query
+[English](#english) · [Русский](#russian) · [Current project](https://github.com/vyacheres/movie-catalog)
 
-## Запуск
+</div>
 
-Для успешного запуска проекта вам понадобиться Node.js, лучше даже LTS.
+---
+<a id="english"></a>
 
-```
+## English
+
+The [current project](https://github.com/vyacheres/movie-catalog) is maintained separately.
+
+### Features
+
+- Browse movie details
+- Search by title and filter by genre or year
+- Add movies to favorites and write reviews
+
+### Tech stack
+
+React, Vite, React Router, Zustand, and TanStack Query.
+
+### Getting started
+
+Install Node.js, then run:
+
+```bash
 npm install
 npm run dev
 ```
 
-После запуска сервера в терминале появится локальный адрес, обычно http://localhost:5173
+Open the local URL printed by Vite, usually http://localhost:5173.
 
-Сборка проекта осущесвляется путем слудейщей команды:
+To build the project, run `npm run build`.
 
+---
+
+---
+
+<a id="russian"></a>
+
+## Русский
+
+[Актуальный проект](https://github.com/vyacheres/movie-catalog) находится в отдельном репозитории.
+
+### Возможности
+
+- Просмотр карточек фильмов
+- Поиск по названию и фильтрация по жанру и году
+- Добавление фильмов в избранное и публикация отзывов
+
+### Технологии
+
+React, Vite, React Router, Zustand и TanStack Query.
+
+### Запуск
+
+Установите Node.js и выполните:
+
+```bash
+npm install
+npm run dev
 ```
-npm run build
-```
+
+Откройте адрес, который выведет Vite, обычно http://localhost:5173.
+
+Для сборки выполните `npm run build`.
